@@ -20,5 +20,6 @@ Welcome to the Programming-methods-project-IMSS wiki!
 
 
 Ссылки на участников:
-??? что за ссылки
+Савинов Дамир - savinov.damir@rambler.ru
+Симанькин Михаил - m.u.r.simankin@mail.ru
 
