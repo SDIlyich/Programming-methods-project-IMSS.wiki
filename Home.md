@@ -15,7 +15,7 @@ Welcome to the Programming-methods-project-IMSS wiki!
 
 [Симанькин Михаил](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Simankin) - Программист\Документовед
 
-Майер Артур - Программист\Документовед
+[Майер Артур](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Mayer) - Программист\Документовед
 
 Иванов Даниил -Программист\Документовед
 
