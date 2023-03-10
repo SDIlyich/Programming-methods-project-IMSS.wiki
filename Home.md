@@ -23,9 +23,5 @@ Welcome to the Programming-methods-project-IMSS wiki!
 Создатель репозитория: Савинов Дамир Ильич savinov.damir@rambler.ru  |  damir.savinov@gmail.com
 
 
-## Ссылки на участников:
-Савинов Дамир - savinov.damir@rambler.ru
-Симанькин Михаил - m.u.r.simankin@mail.ru
-Иванов Даниил - Kiiwi@list.ru
-Артур Майер - hank280704@gmail.com
+
 
