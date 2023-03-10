@@ -12,11 +12,8 @@ Welcome to the Programming-methods-project-IMSS wiki!
 
 ## Роли на проекте:
 [Савинов Дамир](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Savinov) -Главный разработчик
-
 Симанькин Михаил - Программист\Документовед
-
 Майер Артур - Программист\Документовед
-
 Иванов Даниил -Программист\Документовед
 
 
