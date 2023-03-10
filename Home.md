@@ -17,7 +17,7 @@ Welcome to the Programming-methods-project-IMSS wiki!
 
 [Майер Артур](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Mayer) - Программист\Документовед
 
-Иванов Даниил -Программист\Документовед
+[Иванов Даниил](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Ivanov) -Программист\Документовед
 
 
 Создатель репозитория: Савинов Дамир Ильич savinov.damir@rambler.ru  |  damir.savinov@gmail.com
