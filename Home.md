@@ -11,7 +11,7 @@ Welcome to the Programming-methods-project-IMSS wiki!
 
 
 ## Роли на проекте:
-[Савинов Дамир](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Savinov) -Программист\Документовед
+[Савинов Дамир](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Savinov) -Главный разработчик
 
 Симанькин Михаил - Программист\Документовед
 
@@ -20,7 +20,7 @@ Welcome to the Programming-methods-project-IMSS wiki!
 Иванов Даниил -Программист\Документовед
 
 
-Создатель репозитория: Савинов Даммир Ильич savinov.damir@rambler.ru  |  damir.savinov@gmail.com
+Создатель репозитория: Савинов Дамир Ильич savinov.damir@rambler.ru  |  damir.savinov@gmail.com
 
 
 ## Ссылки на участников:
