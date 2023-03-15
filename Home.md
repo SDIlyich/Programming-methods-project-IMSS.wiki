@@ -9,7 +9,7 @@
 
 
 ## Команда проекта:
-[Савинов Дамир](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Savinov) -Главный разработчик            [savinov.damir@rambler.ru](mailto:savinov.damir@rambler.ru) | [damir.savinov@gmail.com](mailto:damir.savinov@gmail.com)
+[Савинов Дамир](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Savinov) -Главный разработчик           
 
 [Симанькин Михаил](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Simankin) - Программист\Документовед
 
