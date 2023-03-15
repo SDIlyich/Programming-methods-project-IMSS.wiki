@@ -19,7 +19,7 @@
 
 
 ## Документы:
-[Документы](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Documents)
+[Documents](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Documents)
 
 
 
