@@ -18,6 +18,9 @@
 [Иванов Даниил](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Ivanov) -Программист\Документовед
 
 
+## Документы:
+[Документы](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Documents)
+
 
 
 
