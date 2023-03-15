@@ -1,2 +1,2 @@
 ## UseCase:
-![Snoopy drawio](https://user-images.githubusercontent.com/113579919/225463510-fb167687-0da6-4fde-bf12-771936c60806.png)
+![Snoopy drawio (1)](https://user-images.githubusercontent.com/113579919/225464354-fe6ac778-319c-4416-a26d-010ab6d2d985.png)
