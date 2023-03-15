@@ -1,5 +1,5 @@
 
-![image_2023-03-16_01-05-48 (1)](https://user-images.githubusercontent.com/113792055/225456612-ecf6e8d1-3ce3-42de-bc18-75b7d5ee9952.png)
+
 
 Welcome to the Programming-methods-project-IMSS wiki!
 Задача этого учебного проекта, обучиться и отработать навыки совместной разработки продукта.
