@@ -18,8 +18,6 @@
 [Иванов Даниил](https://github.com/SDIlyich/Programming-methods-project-IMSS/wiki/Ivanov) -Программист\Документовед
 
 
-Создатель репозитория: Савинов Дамир Ильич savinov.damir@rambler.ru  |  damir.savinov@gmail.com
-
 
 
 
