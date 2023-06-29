@@ -14,3 +14,6 @@ test - в этой ветке ведется тестирование и отл�
 main - в этой ветке находится готовая программа, которая работает стабильно и отвечает на все поставленные задачи
 
 ![Structure drawio](https://user-images.githubusercontent.com/113792055/225586626-5eeb84af-08c5-43b9-8a69-be9855312a3b.png)
+
+[Дефекты+Тест-кейс Майер.xlsx](https://github.com/SDIlyich/Programming-methods-project-IMSS/files/11905504/%2B.-.xlsx)
+[Стратигия тестирования.xlsx](https://github.com/SDIlyich/Programming-methods-project-IMSS/files/11905505/default.xlsx)
