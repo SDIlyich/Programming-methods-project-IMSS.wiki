@@ -17,3 +17,7 @@ main - в этой ветке находится готовая программ
 
 [Дефекты+Тест-кейс Майер.xlsx](https://github.com/SDIlyich/Programming-methods-project-IMSS/files/11905504/%2B.-.xlsx)
 [Стратигия тестирования.xlsx](https://github.com/SDIlyich/Programming-methods-project-IMSS/files/11905505/default.xlsx)
+
+## Диаграмма классов:
+![диаграмма классов](https://github.com/SDIlyich/Programming-methods-project-IMSS/assets/113792055/15b21649-ca2b-4abf-8ac0-93f0b166507e)
+
